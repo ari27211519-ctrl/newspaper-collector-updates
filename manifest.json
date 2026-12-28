@@ -1,9 +1,9 @@
 {
  "edition": "newspaper-collector-test",
- "version": "1.3.1",
+ "version": "1.3.2",
  "runtime": "4482dcdea6757d58",
- "file": "app-1.3.1.zip",
- "size": 313896,
- "sha256": "853ce68882166248aeb901513a5faef294642c022b7cee33ebe303ab69ec80a6",
- "signature": "INlQ1ZV7gh4TI0rei/CPDJMHiGeDc27WVrRhpcjS1ftNlhCGSGP8N9pMVCVTQKjVE15ugpqH2nE/BFhqB55iCg=="
+ "file": "app-1.3.2.zip",
+ "size": 319058,
+ "sha256": "9696412780782accd5d844cb6ad560861a92015914e0a87e77582001ec861296",
+ "signature": "rfaXW4RLo/jENLAbu92Zb8RL/SipD01QqQHoHeQj2Wg5LF8cfCBOGHT9CTlU4GIylttjVKNXEdD9w2R7GuYnBA=="
 }
